@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es-GT">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pruebas de animaciones · Navidad en equipo</title>
+<link rel="stylesheet" href="./animaciones.css?v=3.1.0">
+<script src="./animaciones.js?v=3.1.0" defer></script>
+<script src="./diagnostico.js?v=3.1.0" defer></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f1e7;color:#173b31;font-family:system-ui,Arial,sans-serif;line-height:1.5;overflow-x:hidden}
+main{max-width:760px;margin:auto;padding:30px 20px 80px}
+h1,h2,p{margin:0 0 12px}
+header{padding:20px 0 25px}
+h1{font-family:Georgia,serif;font-size:clamp(29px,6vw,48px);line-height:1.15}
+section.panel{border:1px solid #d9d0bf;background:#fffdf6;border-radius:15px;padding:22px;margin:16px 0}
+.status-row{display:grid;grid-template-columns:minmax(90px,.8fr) minmax(140px,1.2fr);gap:10px;border-bottom:1px solid #eee7d9;padding:12px 0;font-size:14px}
+.status-row:last-child{border:none}
+.status-row strong{font-weight:700}
+.status-value{color:#38594b;overflow-wrap:anywhere}
+.buttons{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}
+button,.back{display:inline-block;padding:12px 17px;border-radius:8px;border:0;color:#fff;background:#204b3d;font:600 14px system-ui,Arial,sans-serif;text-decoration:none;cursor:pointer;min-height:44px}
+button.secondary{border:1px solid #c8b99c;background:#fff9e9;color:#173b31}
+#orbTrack{overflow:hidden;min-height:90px;display:grid;place-items:center;border-radius:12px;background:#e6e9df;margin:15px 0}
+#animationStatus{font-weight:bold;color:#38594b}
+.test-gap{height:150px;display:grid;place-items:center;color:#786448;font-size:14px}
+.test-card{border-radius:16px;background:linear-gradient(130deg,#153c32,#275b43);color:#fff3d3;padding:45px 20px;text-align:center;min-height:180px;margin:0 auto;display:grid;align-content:center}
+.test-card h2{font-family:Georgia,serif;font-size:33px}
+.test-card p{margin:0;color:#f3e2bd}
+.motion-shell[data-motion="right"] .test-card{background:linear-gradient(130deg,#582431,#934b55)}
+.motion-shell[data-motion="zoom"] .test-card{background:linear-gradient(130deg,#294859,#436b75)}
+.sticky-monitor{position:sticky;top:6px;z-index:2;background:#173b31;color:#fff5db;padding:10px 14px;border-radius:9px;font-size:13px;margin:22px 0 15px}
+small{display:block;color:#64736c}
+:focus-visible{outline:3px solid #b98b4b;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Prueba de animaciones</h1><p>Abre este archivo en Chrome, Firefox o Edge antes de publicar. Valida los archivos locales, el estado de movimiento y los eventos de animación reales.</p><small>Versión 3.1.0</small></header>
+<section class="panel"><h2>Diagnóstico del navegador</h2>
+<div class="status-row"><strong>JavaScript</strong><span class="status-value" id="jsStatus">Pendiente. Si no cambia, JavaScript no se ha cargado.</span></div>
+<div class="status-row"><strong>CSS local</strong><span class="status-value" id="cssStatus">Pendiente</span></div>
+<div class="status-row"><strong>Motor de animación</strong><span class="status-value" id="engineStatus">Pendiente</span></div>
+<div class="status-row"><strong>Preferencia del dispositivo</strong><span class="status-value" id="systemStatus">Pendiente</span></div>
+<div class="status-row"><strong>Modo actual</strong><span class="status-value" id="modeStatus">Pendiente</span></div>
+<div class="status-row"><strong>Evento real de animación</strong><span class="status-value" id="animationStatus" aria-live="polite">Pendiente</span></div>
+<div id="orbTrack"><div class="fx-test-orb" id="testOrb">✦</div></div>
+<div class="buttons"><button id="runTest" type="button">Activar y repetir prueba</button><button class="secondary" id="autoMode" type="button">Restaurar preferencia del sistema</button></div>
+<p id="testHint">Si el dispositivo pide reducir el movimiento, usa «Activar y repetir prueba» si deseas verlo.</p>
+</section>
+<h2>Prueba al desplazarte</h2>
+<p>Desplázate hacia abajo, regresa y vuelve a bajar. Debes observar el movimiento de las tarjetas y el incremento de los contadores.</p>
+<div class="sticky-monitor" id="scrollStatus" aria-live="polite">Entradas: 0 · Salidas: 0</div>
+<div class="test-gap" aria-hidden="true">↓</div>
+<div class="motion-shell" data-motion="left"><article class="test-card motion-target"><h2>Entrada lateral</h2><p>Desplazamiento desde la izquierda.</p></article></div>
+<div class="test-gap" aria-hidden="true">↓</div>
+<div class="motion-shell" data-motion="right"><article class="test-card motion-target"><h2>Entrada lateral</h2><p>Desplazamiento desde la derecha.</p></article></div>
+<div class="test-gap" aria-hidden="true">↓</div>
+<div class="motion-shell" data-motion="zoom"><article class="test-card motion-target"><h2>Zoom y fundido</h2><p>La tarjeta aumenta suavemente de tamaño.</p></article></div>
+<div class="test-gap" aria-hidden="true">↑</div>
+<a class="back" href="./index.html?v=3.1.0">Volver a la landing page</a>
+</main>
+</body>
+</html>

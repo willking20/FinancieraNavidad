@@ -1,0 +1,90 @@
+/*
+ * Motor local Navidad Motion 3.1.0.
+ * Animaciones CSS — no necesita AOS, CDN, font, npm o red.
+ * El estado de cada escena lo controla animaciones.js.
+ */
+:root{--navidad-fx-version:3.1.0;--navidad-ease:cubic-bezier(.2,.7,.22,1);}
+.motion-shell{min-width:0;--fx-x:0px;--fx-y:80px;--fx-r:0deg;--fx-s:.94;--fx-blur:0px;--fx-out-x:0px;--fx-out-y:-45px;--fx-out-r:0deg;--fx-out-s:.92;--fx-duration:1s;}
+.motion-shell[data-motion="left"]{--fx-x:-82px;--fx-y:24px;--fx-out-x:-58px;--fx-out-y:-20px;}
+.motion-shell[data-motion="right"]{--fx-x:82px;--fx-y:24px;--fx-out-x:58px;--fx-out-y:-20px;}
+.motion-shell[data-motion="zoom"]{--fx-x:0px;--fx-y:36px;--fx-s:.63;--fx-out-s:.78;}
+.motion-shell[data-motion="tilt"]{--fx-x:34px;--fx-y:52px;--fx-r:-9deg;--fx-s:.83;--fx-out-r:7deg;--fx-out-x:-24px;}
+.motion-shell[data-motion="blur"]{--fx-y:55px;--fx-blur:7px;--fx-s:.9;--fx-out-s:.86;}
+.motion-shell[data-motion="ribbon"]{--fx-x:0px;--fx-y:8px;--fx-s:.35;--fx-out-y:0px;--fx-out-s:.35;--fx-duration:.8s;}
+.motion-shell[data-motion="rise"]{--fx-y:88px;--fx-out-y:-65px;--fx-s:.92;}
+/* Safe default: content stays visible until the engine registers a scene. */
+.fx-ready .motion-shell.fx-pending > .motion-target{opacity:.25;transform:translate3d(var(--fx-x),var(--fx-y),0) rotate(var(--fx-r)) scale(var(--fx-s));}
+.fx-ready .motion-shell.fx-enter > .motion-target{animation:navidad-enter var(--fx-duration) var(--navidad-ease) both;transform-origin:center;}
+.fx-ready .motion-shell.fx-exit-up > .motion-target{animation:navidad-exit-up .66s ease-in both;transform-origin:center;}
+.fx-ready .motion-shell.fx-exit-down > .motion-target{animation:navidad-exit-down .66s ease-in both;transform-origin:center;}
+.fx-ready .motion-shell.fx-steady > .motion-target{opacity:1;transform:none;filter:none;}
+.fx-ready .motion-shell.fx-enter .ribbon-line::after{animation:navidad-line .9s var(--navidad-ease) both;}
+.fx-ready .motion-shell.fx-enter .message-icon{animation:navidad-star .95s var(--navidad-ease) both,floatStar 4s 1s ease-in-out infinite;}
+@keyframes navidad-enter{
+  0%{opacity:.20;transform:translate3d(var(--fx-x),var(--fx-y),0) rotate(var(--fx-r)) scale(var(--fx-s));filter:blur(var(--fx-blur));}
+  72%{opacity:1;transform:translate3d(0,-3px,0) rotate(0deg) scale(1.012);filter:blur(0);}
+  100%{opacity:1;transform:translate3d(0,0,0) rotate(0deg) scale(1);filter:blur(0);}
+}
+@keyframes navidad-exit-up{
+  from{opacity:1;transform:translate3d(0,0,0) rotate(0deg) scale(1);}
+  to{opacity:.22;transform:translate3d(var(--fx-out-x),var(--fx-out-y),0) rotate(var(--fx-out-r)) scale(var(--fx-out-s));}
+}
+@keyframes navidad-exit-down{
+  from{opacity:1;transform:translate3d(0,0,0) rotate(0deg) scale(1);}
+  to{opacity:.22;transform:translate3d(var(--fx-x),var(--fx-y),0) rotate(var(--fx-r)) scale(var(--fx-s));}
+}
+@keyframes navidad-line{from{transform:scaleX(.02);opacity:.15;}to{transform:scaleX(1);opacity:1;}}
+@keyframes navidad-star{0%{transform:rotate(-45deg) scale(.25);opacity:.2;}65%{transform:rotate(8deg) scale(1.17);opacity:1;}100%{transform:rotate(0deg) scale(1);opacity:1;}}
+/* Independent decorations (CSS fallback also works without canvas or network). */
+.css-snow{position:fixed;inset:0;z-index:21;pointer-events:none;overflow:hidden;}
+.css-snow i{position:absolute;display:block;top:-8vh;left:var(--left);font-size:var(--size);font-style:normal;color:#f9e6b6;text-shadow:0 0 6px #d0a05490;opacity:.72;animation:navidad-fall var(--duration) var(--delay) linear infinite;}
+.css-snow i:nth-child(1){--left:7%;--size:18px;--duration:13s;--delay:-10s;}
+.css-snow i:nth-child(2){--left:15%;--size:16px;--duration:10s;--delay:-3s;}
+.css-snow i:nth-child(3){--left:26%;--size:14px;--duration:15s;--delay:-8s;}
+.css-snow i:nth-child(4){--left:34%;--size:20px;--duration:11s;--delay:-1s;}
+.css-snow i:nth-child(5){--left:43%;--size:17px;--duration:12s;--delay:-9s;}
+.css-snow i:nth-child(6){--left:51%;--size:18px;--duration:16s;--delay:-6s;}
+.css-snow i:nth-child(7){--left:59%;--size:14px;--duration:13s;--delay:-2s;}
+.css-snow i:nth-child(8){--left:66%;--size:17px;--duration:10s;--delay:-7s;}
+.css-snow i:nth-child(9){--left:73%;--size:17px;--duration:14s;--delay:-11s;}
+.css-snow i:nth-child(10){--left:81%;--size:20px;--duration:16s;--delay:-12s;}
+.css-snow i:nth-child(11){--left:89%;--size:14px;--duration:12s;--delay:-4s;}
+.css-snow i:nth-child(12){--left:97%;--size:17px;--duration:11s;--delay:-8s;}
+@keyframes navidad-fall{0%{transform:translate3d(-9px,-5vh,0) rotate(0deg);}45%{transform:translate3d(20px,45vh,0) rotate(160deg);}100%{transform:translate3d(-12px,116vh,0) rotate(340deg);}}
+/* Reproducir la portada cuando se activan los efectos de forma manual. */
+.motion-force .hero-copy h1{animation:heroIn 1.1s .12s var(--navidad-ease) both;}
+.motion-toggle{z-index:65;min-height:44px;}
+.motion-toggle[aria-pressed="true"]{background:#f5dba5;color:#263b30;border-color:#b89b61;}
+.motion-toggle[aria-pressed="true"] .motion-toggle-icon{border-color:#6a6d5360;}
+.motion-toggle:focus-visible{outline:3px solid #f2ca73;outline-offset:3px;}
+/* Small screens: keep motion noticeable and prevent lateral overflow. */
+@media(max-width:640px){
+  .motion-shell[data-motion="left"]{--fx-x:-38px;--fx-y:20px;--fx-out-x:-23px;}
+  .motion-shell[data-motion="right"]{--fx-x:38px;--fx-y:20px;--fx-out-x:23px;}
+  .motion-shell[data-motion="rise"]{--fx-y:46px;--fx-out-y:-32px;}
+  .motion-shell[data-motion="tilt"]{--fx-x:19px;--fx-y:36px;--fx-r:-6deg;}
+  .motion-shell[data-motion="ribbon"]{--fx-s:.5;}
+  .css-snow i:nth-child(n+9){display:none;}
+}
+/* Honour the device's accessibility preference by default.
+   Explicit opt-in from the ALWAYS ENABLED page button overrides it. */
+@media(prefers-reduced-motion:reduce){
+  html:not(.motion-force){scroll-behavior:auto!important;}
+  html:not(.motion-force) *,html:not(.motion-force) *::before,html:not(.motion-force) *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  html:not(.motion-force) .motion-target{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important;}
+  html:not(.motion-force) #snow,html:not(.motion-force) .css-snow{display:none;}
+  html:not(.motion-force) .hero-art{transform:none!important;}
+}
+html.motion-paused{scroll-behavior:auto!important;}
+html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+html.motion-paused .motion-target{opacity:1!important;transform:none!important;filter:none!important;clip-path:none!important;}
+html.motion-paused #snow,html.motion-paused .css-snow{display:none;}
+html.motion-paused .hero-art{transform:none!important;}
+/* Verificación independiente: animationstart y animationend deben dispararse. */
+.fx-test-orb{position:relative;width:64px;height:64px;display:grid;place-items:center;margin:10px auto;background:#dcb67c;color:#14382d;border-radius:50%;font-size:28px;box-shadow:0 9px 25px #173d3040;}
+.fx-test-orb.fx-test-run{animation:navidad-test 1.25s ease-in-out both;}
+@keyframes navidad-test{
+  0%{transform:translateX(-64px) rotate(-25deg) scale(.7);opacity:.3;}
+  50%{transform:translateX(64px) rotate(27deg) scale(1.15);opacity:1;}
+  100%{transform:translateX(0) rotate(0) scale(1);opacity:1;}
+}

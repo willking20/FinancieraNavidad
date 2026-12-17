@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es-GT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#102d25">
+  <meta name="description" content="Recorre una historia de Navidad y Año Nuevo. Descubre los recuerdos y mensajes de nuestro equipo.">
+  <title>Navidad en equipo | Una historia que continúa</title>
+  <link rel="stylesheet" href="./styles.css?v=3.1.0">
+  <link rel="stylesheet" href="./animaciones.css?v=3.1.0">
+  <script src="./animaciones.js?v=3.1.0" defer></script>
+  <script src="./contenido.js?v=3.1.0" defer></script>
+  <script src="./app.js?v=3.1.0" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#recuerdos">Ir a los recuerdos</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="css-snow" id="cssSnow" aria-hidden="true">
+    <i>✧</i><i>·</i><i>✦</i><i>·</i><i>✧</i><i>·</i><i>✦</i><i>·</i><i>✧</i><i>·</i><i>✦</i><i>·</i>
+  </div>
+  <button type="button" class="motion-toggle" id="motionToggle" aria-pressed="false" title="Activar o pausar animaciones"><span class="motion-toggle-icon" aria-hidden="true">Ⅱ</span><span id="motionLabel">Pausar animaciones</span></button>
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-sparks" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><i>✧</i><i>✦</i></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="kicker"><span class="sparkle">✦</span> NAVIDAD EN EQUIPO · 2026</p>
+          <h1 id="hero-title">Los mejores regalos<br>no vienen <em>envueltos.</em></h1>
+          <p class="hero-text">Este año nos regaló historias, aprendizajes y personas inolvidables. Hoy queremos revivirlos contigo.</p>
+          <a class="hero-link" href="#recuerdos">Comenzar el recorrido <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-bottom" aria-hidden="true"><span>UNA HISTORIA PARA COMPARTIR</span><span class="scroll-hint"><i></i> DESLIZA HACIA ABAJO</span></div>
+    </section>
+    <section class="memories expedition" id="recuerdos" aria-labelledby="memories-title">
+      <div class="intro motion-shell" data-motion="rise"><div class="motion-target">
+        <div class="ornament" aria-hidden="true">✧ <span>✦</span> ✧</div>
+        <h2 id="memories-title">Un año lleno de <em>recuerdos.</em></h2>
+        <p>Entre mensajes, luces y sorpresas, encontrarás las fotografías que guardan pequeños instantes de nuestra historia. Toca cada escena para descubrirla.</p>
+        <div class="progress-card">
+          <span class="progress-label"><strong id="openCount">0</strong> de <strong id="giftCount">12</strong> fotografías descubiertas</span>
+          <div class="progress-track" role="progressbar" id="giftProgress" aria-label="Fotografías descubiertas" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0"><span id="giftBar"></span></div>
+          <span id="progressMessage" class="progress-note" aria-live="polite">Cada escena guarda un recuerdo.</span>
+        </div>
+      </div></div>
+      <div id="giftList" class="journey"></div>
+      <noscript><p class="noscript">Activa JavaScript para descubrir las fotografías y los mensajes de esta historia.</p></noscript>
+    </section>
+    <section class="finale new-year" aria-labelledby="final-title">
+      <div class="new-year-light" aria-hidden="true"></div>
+      <div class="fireworks" id="fireworks" aria-hidden="true"></div>
+      <div class="finale-inner motion-shell" data-motion="zoom"><div class="motion-target">
+        <div class="ornament finale-ornament" aria-hidden="true">✧ <span>✦</span> ✧</div>
+        <p class="kicker">CON TODO NUESTRO CARIÑO</p>
+        <h2 id="final-title">¡Feliz <em>Navidad!</em></h2>
+        <div class="year-shift" aria-label="De 2026 a 2027"><span class="year-old">2026</span><span class="year-arrow" aria-hidden="true">→</span><span class="year-new">2027</span></div>
+        <p>Que este nuevo año nos encuentre con salud, esperanza, nuevas oportunidades y el mismo entusiasmo por construir grandes cosas juntos.</p>
+        <div class="final-line"></div>
+        <p class="signature">Gracias por ser parte de esta historia.</p>
+        <p class="completion" id="completion" hidden>✦ ¡Has descubierto todos nuestros recuerdos! ✦</p>
+        <button class="celebrate-year" id="celebrateYear" type="button">¡Celebremos el 2027! <span aria-hidden="true">✦</span></button>
+        <a class="back-link" href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a>
+      </div></div>
+    </section>
+  </main>
+  <footer><span>Navidad en equipo</span><span>2026 — 2027 · Hecho con cariño</span></footer>
+  <dialog id="photoDialog" class="photo-dialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" id="closeDialog" type="button" aria-label="Cerrar fotografía">×</button>
+    <h2 id="dialogTitle"></h2><img id="dialogImage" alt="">
+  </dialog>
+  <template id="giftTemplate">
+    <article class="memory story-photo">
+      <div class="motion-shell copy-shell"><div class="memory-copy motion-target">
+        <div class="memory-index"><span class="mini-star" aria-hidden="true">✦</span><span class="memory-number"></span></div>
+        <h3></h3><p></p>
+        <span class="copy-status"><span aria-hidden="true">◇</span> Un recuerdo por descubrir</span>
+      </div></div>
+      <div class="motion-shell photo-shell"><div class="gift-card motion-target">
+        <button type="button" class="gift-trigger" aria-expanded="false">
+          <span class="gift-atmosphere" aria-hidden="true"></span>
+          <span class="gift-scene scene-gift" aria-hidden="true">
+            <span class="ground-shadow"></span>
+            <span class="gift-box"><span class="box-body"><i class="ribbon-vertical"></i><i class="ribbon-horizontal"></i><i class="box-shine"></i></span><span class="box-side"></span><span class="box-lid"><i class="lid-ribbon"></i><i class="bow bow-left"></i><i class="bow bow-right"></i><i class="bow-knot"></i><i class="ribbon-tail tail-left"></i><i class="ribbon-tail tail-right"></i></span></span>
+            <span class="gift-stars">✧</span><span class="gift-stars second">✦</span><span class="gift-stars third">✧</span>
+          </span>
+          <span class="discovery-scene" aria-hidden="true"></span>
+          <span class="gift-cta"><span class="gift-cta-text">Abrir regalo</span><span class="gift-arrow" aria-hidden="true">↗</span></span>
+          <span class="gift-help">Toca para descubrir la sorpresa</span>
+        </button>
+        <div class="gift-photo" hidden>
+          <div class="photo-frame"><div class="photo-image-wrap">
+            <img class="memory-photo" alt="" decoding="async" hidden>
+            <div class="photo-placeholder" hidden><span class="camera-icon" aria-hidden="true"><i></i></span><strong>Tu fotografía aquí</strong><small>Espacio reservado para un recuerdo del equipo</small></div>
+          </div><div class="photo-caption"><span class="caption-text"></span><span aria-hidden="true">✧</span></div></div>
+          <div class="photo-actions"><button type="button" class="zoom-button" hidden>Ver fotografía <span aria-hidden="true">↗</span></button><button type="button" class="close-gift">Ocultar recuerdo <span aria-hidden="true">↶</span></button></div>
+        </div>
+        <div class="confetti" aria-hidden="true"></div>
+      </div></div>
+    </article>
+  </template>
+  <template id="messageTemplate">
+    <article class="message-shell motion-shell"><div class="message-card motion-target">
+      <span class="message-shimmer" aria-hidden="true"></span>
+      <div class="message-border" aria-hidden="true"></div>
+      <span class="message-icon" aria-hidden="true">✦</span>
+      <p class="message-category"></p>
+      <h3></h3><p class="message-body"></p>
+      <span class="message-flourish" aria-hidden="true">✧ ─ ✦ ─ ✧</span>
+    </div></article>
+  </template>
+</body>
+</html>
