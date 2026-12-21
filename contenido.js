@@ -1,52 +1,51 @@
 /*
- * EDITA ESTE ARCHIVO PARA PERSONALIZAR EL RECORRIDO.
- * Cada elemento es un mensaje o una fotografía. Puedes agregar, quitar
- * o cambiar el orden de cualquier elemento sin editar HTML ni CSS.
- * Métodos de revelación: gift, envelope, ornament, window, polaroid, globe.
- * Estilos de mensajes: cream, forest, wine, night.
- * Temas de fotografía: red, gold, green, cream, night.
+ * NAVIDAD EN EQUIPO · 2026–2027
+ * Fotografías reales del equipo y mensajes preparados para cada recuerdo.
+ * Puedes agregar, quitar o reordenar elementos sin modificar el HTML.
+ * Métodos: gift, envelope, ornament, window, polaroid, globe.
+ * Estilos: cream, forest, wine, night. Temas: red, gold, green, cream, night.
  */
 window.CONTENIDO_NAVIDAD = [
   {
-    titulo: "El regalo de haber coincidido",
-    subtitulo: "Un año que vale la pena recordar.",
-    capitulo: "El camino compartido",
+    titulo: "El trabajo nos hizo coincidir",
+    subtitulo: "La amistad, las risas y los buenos momentos hicieron que valiera la pena.",
+    capitulo: "Los recuerdos que nos unen",
     elementos: [
-      { tipo:"mensaje", categoria:"La magia de coincidir", titulo:"El mejor regalo fue compartir este año.", texto:"La Navidad nos recuerda que el tiempo, la compañía y las pequeñas muestras de cariño tienen un valor que ningún regalo material puede igualar.", estilo:"cream", simbolo:"✦" },
-      { tipo:"foto", titulo:"Todo comenzó aquí", texto:"Cada gran historia comienza con personas dispuestas a compartir un mismo camino.", foto:"assets/fotos/foto-01.jpg", pie:"Nuestros comienzos", tema:"red", metodo:"gift" },
-      { tipo:"foto", titulo:"El valor de trabajar juntos", texto:"Entre desafíos, ideas y aprendizajes, descubrimos que juntos podemos llegar más lejos.", foto:"assets/fotos/foto-02.jpg", pie:"El equipo en acción", tema:"gold", metodo:"envelope" },
-      { tipo:"mensaje", categoria:"Nuestro mayor logro", titulo:"Juntos hicimos que los días contaran.", texto:"Cada tarea concluida, cada reto superado y cada palabra de apoyo fueron construyendo algo más grande que los propios resultados: un equipo que sigue creciendo.", estilo:"forest", simbolo:"✧" },
-      { tipo:"foto", titulo:"Risas que no se olvidan", texto:"Los mejores momentos también nacen de una conversación, una broma y una sonrisa inesperada.", foto:"assets/fotos/foto-03.jpg", pie:"Momentos de alegría", tema:"green", metodo:"ornament" },
-      { tipo:"mensaje", categoria:"Una pausa para agradecer", titulo:"Que nunca nos falten razones para sonreír.", texto:"Que en medio de las responsabilidades siempre encontremos un espacio para la alegría, la amistad y los pequeños instantes que hacen especial cada día.", estilo:"wine", simbolo:"✦" },
-      { tipo:"foto", titulo:"Pequeñas grandes victorias", texto:"Los logros se disfrutan aún más cuando los alcanzamos en equipo.", foto:"assets/fotos/foto-04.jpg", pie:"Celebrando los logros", tema:"cream", metodo:"window" }
+      { tipo:"mensaje", categoria:"El regalo de coincidir", titulo:"Entre tantas personas en el mundo, qué suerte haber coincidido.", texto:"La Navidad tiene una manera especial de recordarnos que las mejores cosas no siempre se compran ni se envuelven. A veces llegan en forma de compañeros que se convierten en amigos, de conversaciones que alegran el día y de personas con las que da gusto compartir el camino.", estilo:"cream", simbolo:"✦" },
+      { tipo:"foto", titulo:"La mejor parte del equipo somos nosotros", texto:"El trabajo nos reunió, pero fueron las bromas, las conversaciones y el apoyo de todos los que hicieron especiales tantos días. Que nunca perdamos esas ganas de reír y de seguir sumando buenos recuerdos.", foto:"assets/fotos/foto-01.jpg", pie:"Personas que hacen más bonito el camino.", alt:"Fotografía grupal del equipo reunido de pie, sonriendo a la cámara.", tema:"red", metodo:"gift" },
+      { tipo:"foto", titulo:"Una mesa, mil anécdotas", texto:"Entre la comida, las conversaciones y las risas, las horas pasan volando. Porque no importa tanto el lugar ni lo que haya en el menú, sino las personas con quienes compartimos la mesa.", foto:"assets/fotos/foto-02.jpg", pie:"Las mejores sobremesas se comparten.", alt:"Grupo de compañeros reunido alrededor de una mesa de restaurante con comida y bebidas.", tema:"gold", metodo:"envelope" },
+      { tipo:"mensaje", categoria:"Aquí también se celebra", titulo:"Que nunca falten las risas, el pastel y los buenos amigos.", texto:"Este año no solo se trató de cumplir tareas y alcanzar metas. También fue una oportunidad para celebrar la vida, hacer una pausa y disfrutar de esos instantes en los que todos dejamos de lado las prisas para estar presentes.", estilo:"forest", simbolo:"✧" },
+      { tipo:"foto", titulo:"Siempre hay un motivo para festejar", texto:"Un pastel sobre la mesa y un grupo de amigos alrededor: a veces eso es todo lo que necesitamos para transformar un día cualquiera en un recuerdo que vale la pena guardar.", foto:"assets/fotos/foto-03.jpg", pie:"Un momento dulce, en la mejor compañía.", alt:"Compañeros sentados alrededor de una mesa con un pastel decorado en rojo y blanco.", tema:"green", metodo:"ornament" },
+      { tipo:"mensaje", categoria:"Lo que no aparece en el calendario", titulo:"No todos los grandes recuerdos tuvieron una fecha especial.", texto:"Algunos nacieron de una pausa para conversar, de un chiste inesperado o de un momento compartido. Que en estas fiestas recordemos que también hay magia en lo cotidiano y que la amistad se construye con esos pequeños encuentros.", estilo:"wine", simbolo:"✦" },
+      { tipo:"foto", titulo:"Las sonrisas también son un logro", texto:"Una fotografía como esta guarda mucho más que una celebración: guarda la alegría de poder detenernos un momento, acompañarnos y compartir una buena porción de felicidad.", foto:"assets/fotos/foto-04.jpg", pie:"Cuando celebrar juntos hace todo más dulce.", alt:"Personas reunidas y sonriendo alrededor de una mesa con pastel y vasos.", tema:"cream", metodo:"window" }
     ]
   },
   {
     titulo: "Una Navidad para agradecer",
-    subtitulo: "Lo más valioso de este año tiene nombre, rostro y corazón.",
-    capitulo: "La gratitud",
+    subtitulo: "Que nunca se nos olvide lo valioso de tenernos los unos a los otros.",
+    capitulo: "La amistad es un regalo",
     elementos: [
-      { tipo:"mensaje", categoria:"Espíritu navideño", titulo:"Que la paz y la esperanza lleguen a cada hogar.", texto:"Deseamos que esta Navidad esté llena de serenidad, salud y cariño para ti y para todas las personas que forman parte de tu vida.", estilo:"wine", simbolo:"✧" },
-      { tipo:"foto", titulo:"Más que compañeros", texto:"Agradecemos a esas personas que hicieron más agradable la rutina y más especial cada día.", foto:"assets/fotos/foto-05.jpg", pie:"Personas que dejan huella", tema:"gold", metodo:"polaroid" },
-      { tipo:"foto", titulo:"Una mirada al pasado", texto:"Hay instantes que parecen pequeños, pero al recordarlos se convierten en los más valiosos.", foto:"assets/fotos/foto-06.jpg", pie:"Lo que vivimos juntos", tema:"red", metodo:"globe" },
-      { tipo:"mensaje", categoria:"A quienes nos acompañan", titulo:"Gracias por sumar lo mejor de ti.", texto:"Tu entusiasmo, tu esfuerzo y tu manera de apoyar a los demás hicieron una diferencia. Que esta temporada también sea una oportunidad para reconocer todo lo que aportamos juntos.", estilo:"cream", simbolo:"✦" },
-      { tipo:"foto", titulo:"Detalles que nos unen", texto:"Un gesto amable, una ayuda a tiempo o una conversación pueden convertirse en grandes recuerdos.", foto:"assets/fotos/foto-07.jpg", pie:"Los pequeños detalles", tema:"cream", metodo:"gift" },
-      { tipo:"mensaje", categoria:"El deseo de estas fiestas", titulo:"Que la Navidad ilumine lo que realmente importa.", texto:"Que disfrutemos el presente sin prisa, abracemos a quienes queremos y guardemos en el corazón la certeza de haber compartido un año lleno de momentos especiales.", estilo:"forest", simbolo:"✧" },
-      { tipo:"foto", titulo:"Nuestro espíritu navideño", texto:"Que la alegría de esta temporada nos recuerde la importancia de celebrar la compañía de quienes nos rodean.", foto:"assets/fotos/foto-08.jpg", pie:"Una Navidad en equipo", tema:"night", metodo:"envelope" }
+      { tipo:"mensaje", categoria:"Gracias por estar", titulo:"Lo más bonito del año no fue lo que hicimos, sino con quiénes lo hicimos.", texto:"Gracias a quienes compartieron una sonrisa, tuvieron una palabra de ánimo, hicieron más llevaderos los días difíciles o simplemente estuvieron presentes. Cada uno, a su manera, hizo que este equipo tuviera algo especial.", estilo:"wine", simbolo:"✧" },
+      { tipo:"foto", titulo:"De compañeros a personas que dejan huella", texto:"Detrás de cada rostro de esta foto hay una historia, una manera de aportar y una razón para agradecer. Que la Navidad nos recuerde que muchas veces la mejor compañía llega sin avisar, en medio de la rutina.", foto:"assets/fotos/foto-05.jpg", pie:"Distintas historias, una gran compañía.", alt:"Retrato grupal de compañeros reunidos de pie, algunos sonriendo y saludando.", tema:"gold", metodo:"polaroid" },
+      { tipo:"foto", titulo:"Un pastel y muchos buenos deseos", texto:"Que la vida nos regale más momentos para celebrar, más oportunidades para compartir y más personas dispuestas a alegrarse por las cosas buenas que nos suceden. ¡Los buenos deseos siempre saben mejor entre amigos!", foto:"assets/fotos/foto-06.jpg", pie:"Que siempre haya motivos para celebrar la vida.", alt:"Grupo de compañeros reunido con una persona que sostiene un pastel.", orientacion:"vertical", tema:"red", metodo:"globe" },
+      { tipo:"mensaje", categoria:"Mi deseo para ti", titulo:"Que esta Navidad te abrace con todo lo bueno que mereces.", texto:"Que tu hogar esté lleno de paz, que tengas salud para disfrutar a tus seres queridos y que encuentres motivos para sonreír incluso en los días más sencillos. Que la alegría que compartimos durante el año vuelva a ti multiplicada.", estilo:"cream", simbolo:"✦" },
+      { tipo:"foto", titulo:"Los pequeños momentos son los grandes recuerdos", texto:"Puede que dentro de muchos años olvidemos algunos pendientes, fechas o detalles del trabajo, pero seguro que una foto así seguirá sacándonos una sonrisa. Gracias por ponerle ese toque especial a los días ordinarios.", foto:"assets/fotos/foto-07.jpg", pie:"Una pausa que merece quedarse en la memoria.", alt:"Grupo reunido en una mesa larga, con un pastel frente a uno de los compañeros.", tema:"cream", metodo:"gift" },
+      { tipo:"mensaje", categoria:"Un deseo de amistad", titulo:"Que nunca nos falten personas con quienes ser nosotros mismos.", texto:"Que sigamos encontrando tiempo para escucharnos, echarnos una mano y celebrar los logros de los demás. Que la confianza y el buen humor sigan siendo parte de nuestras mejores tradiciones. Esa también es una forma muy bonita de vivir la Navidad.", estilo:"forest", simbolo:"✧" },
+      { tipo:"foto", titulo:"Compartir es nuestra mejor tradición", texto:"Hay fotos muy parecidas, pero ninguna guarda exactamente la misma sonrisa. Cada instante cuenta su propia historia y nos recuerda que vale la pena detenernos, celebrar y tomar una foto más.", foto:"assets/fotos/foto-08.jpg", pie:"Una sonrisa más para nuestra colección.", alt:"Compañeros sonriendo alrededor de una mesa larga con un pastel en primer plano.", tema:"night", metodo:"envelope" }
     ]
   },
   {
-    titulo: "El comienzo de nuevas historias",
-    subtitulo: "Despedimos el 2026 con gratitud y recibimos el 2027 con ilusión.",
-    capitulo: "Los nuevos comienzos",
+    titulo: "Que el 2027 nos encuentre sonriendo",
+    subtitulo: "Cerramos un capítulo lleno de buenos momentos y abrimos otro con esperanza.",
+    capitulo: "Navidad y nuevos comienzos",
     elementos: [
-      { tipo:"mensaje", categoria:"Adiós, 2026", titulo:"Gracias por las lecciones y los momentos vividos.", texto:"Dejamos atrás un año de esfuerzos y aprendizajes. Nos llevamos lo mejor de cada experiencia y la esperanza de que vienen nuevos motivos para celebrar.", estilo:"night", simbolo:"✦" },
-      { tipo:"foto", titulo:"Historias que permanecen", texto:"Aunque cambie el calendario, las historias que construimos en compañía seguirán con nosotros.", foto:"assets/fotos/foto-09.jpg", pie:"Recuerdos que permanecen", tema:"red", metodo:"ornament" },
-      { tipo:"foto", titulo:"Mirando hacia adelante", texto:"Cada nuevo comienzo es una oportunidad para atrevernos, aprender y construir algo diferente.", foto:"assets/fotos/foto-10.jpg", pie:"Nuevos horizontes", tema:"night", metodo:"window" },
-      { tipo:"mensaje", categoria:"Bienvenido, 2027", titulo:"Que cada meta tenga un nuevo motivo para comenzar.", texto:"Deseamos un año de oportunidades, proyectos cumplidos, bienestar y valentía para superar los retos que vendrán. Que la esperanza guíe cada uno de nuestros pasos.", estilo:"forest", simbolo:"✧" },
-      { tipo:"foto", titulo:"Un brindis por lo que viene", texto:"Que el próximo año nos regale nuevas historias, más sonrisas y muchas razones para reunirnos.", foto:"assets/fotos/foto-11.jpg", pie:"Por un nuevo año", tema:"gold", metodo:"polaroid" },
-      { tipo:"mensaje", categoria:"Nuestro último deseo", titulo:"Que el 2027 nos encuentre juntos y llenos de ilusión.", texto:"Que tengamos salud para disfrutar, sabiduría para aprender, energía para avanzar y personas con quienes celebrar cada logro. ¡Feliz Año Nuevo!", estilo:"wine", simbolo:"✦" },
-      { tipo:"foto", titulo:"Esta historia continúa", texto:"La última sorpresa de este recorrido es también una invitación a seguir creando recuerdos juntos.", foto:"assets/fotos/foto-12.jpg", pie:"Hasta el próximo recuerdo", tema:"green", metodo:"globe" }
+      { tipo:"mensaje", categoria:"La magia de diciembre", titulo:"La Navidad es más bonita cuando se comparte.", texto:"Entre luces, detalles, comida y conversaciones, lo que verdaderamente ilumina una celebración es la alegría de estar juntos. Que estas fiestas nos permitan disfrutar sin prisa, agradecer lo vivido y recordar cuánto valor tienen las personas que nos acompañan.", estilo:"night", simbolo:"✦" },
+      { tipo:"foto", titulo:"¡La Navidad llegó a nuestra mesa!", texto:"Los detalles navideños, las tazas y las sonrisas nos recuerdan que diciembre no se trata de hacer todo perfecto, sino de compartir la ilusión de estar juntos. ¡Que esta alegría nos acompañe durante todo el año!", foto:"assets/fotos/foto-09.jpg", pie:"Un ratito de Navidad con la mejor compañía.", alt:"Equipo reunido alrededor de una mesa con vasos rojos, comida y decoración navideña.", tema:"red", metodo:"ornament" },
+      { tipo:"foto", titulo:"Que nunca se nos acaben los pretextos", texto:"Para celebrar un logro, partir un pastel, compartir una conversación o simplemente reunirnos porque sí. Ojalá el próximo año nos regale muchas más ocasiones para llenar el álbum de nuevos recuerdos.", foto:"assets/fotos/foto-10.jpg", pie:"Más momentos así, por favor.", alt:"Grupo de compañeros alrededor de una mesa con pastel; algunos saludan a la cámara.", tema:"night", metodo:"window" },
+      { tipo:"mensaje", categoria:"Adiós, 2026. Bienvenido, 2027.", titulo:"Que el nuevo año venga con cero ganas de rendirnos y mil motivos para celebrar.", texto:"Que tengamos salud, serenidad para resolver los retos, entusiasmo para comenzar nuevos proyectos y valentía para perseguir nuestros sueños. Que cada logro se convierta en una alegría compartida, y que siempre tengamos tiempo para disfrutar el camino.", estilo:"forest", simbolo:"✧" },
+      { tipo:"foto", titulo:"La magia no estaba solamente en el árbol", texto:"Estaba también en las personas alrededor de la mesa, en los pequeños detalles y en la disposición de compartir un momento especial. Gracias por hacer que las fiestas tengan ese significado tan humano.", foto:"assets/fotos/foto-11.jpg", pie:"La compañía que ilumina la temporada.", alt:"Grupo posando junto a una mesa con adornos de Navidad y vasos rojos.", tema:"gold", metodo:"polaroid" },
+      { tipo:"mensaje", categoria:"Nuestro brindis para el año nuevo", titulo:"Por todo lo que fuimos, por lo que somos y por lo que viene.", texto:"Por las experiencias que nos hicieron crecer, por las risas que nos hicieron bien y por los amigos que encontramos en esta etapa de la vida. Que el 2027 nos regale nuevos sueños, oportunidades, salud para disfrutarlas y amistad para celebrarlas. ¡Feliz Navidad y un próspero Año Nuevo!", estilo:"wine", simbolo:"✦" },
+      { tipo:"foto", titulo:"El último regalo es seguir coincidiendo", texto:"Si pudiéramos pedir algo para el próximo año, sería tener nuevas historias que contar, más mesas que compartir, más fotografías que abrir y muchas más razones para sonreír junto a todos ustedes. Gracias por formar parte de este año tan especial.", foto:"assets/fotos/foto-12.jpg", pie:"Lo mejor de esta historia todavía está por venir.", alt:"Retrato de compañeros reunidos en una convivencia con decoración navideña.", tema:"green", metodo:"globe" }
     ]
   }
 ];

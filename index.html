@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#102d25">
   <meta name="description" content="Recorre una historia de Navidad y Año Nuevo. Descubre los recuerdos y mensajes de nuestro equipo.">
   <title>Navidad en equipo | Una historia que continúa</title>
-  <link rel="stylesheet" href="./styles.css?v=3.1.0">
+  <link rel="stylesheet" href="./styles.css?v=3.2.0">
   <link rel="stylesheet" href="./animaciones.css?v=3.1.0">
   <script src="./animaciones.js?v=3.1.0" defer></script>
-  <script src="./contenido.js?v=3.1.0" defer></script>
-  <script src="./app.js?v=3.1.0" defer></script>
+  <script src="./contenido.js?v=3.2.0" defer></script>
+  <script src="./app.js?v=3.2.0" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#recuerdos">Ir a los recuerdos</a>
@@ -29,7 +29,7 @@
         <div class="hero-copy">
           <p class="kicker"><span class="sparkle">✦</span> NAVIDAD EN EQUIPO · 2026</p>
           <h1 id="hero-title">Los mejores regalos<br>no vienen <em>envueltos.</em></h1>
-          <p class="hero-text">Este año nos regaló historias, aprendizajes y personas inolvidables. Hoy queremos revivirlos contigo.</p>
+          <p class="hero-text">El 2026 nos regaló mucho más que días de trabajo: nos regaló risas, amistad, celebraciones y personas con quienes vale la pena coincidir. Esta pequeña historia es para todos ustedes.</p>
           <a class="hero-link" href="#recuerdos">Comenzar el recorrido <span aria-hidden="true">↓</span></a>
         </div>
       </div>
@@ -39,7 +39,7 @@
       <div class="intro motion-shell" data-motion="rise"><div class="motion-target">
         <div class="ornament" aria-hidden="true">✧ <span>✦</span> ✧</div>
         <h2 id="memories-title">Un año lleno de <em>recuerdos.</em></h2>
-        <p>Entre mensajes, luces y sorpresas, encontrarás las fotografías que guardan pequeños instantes de nuestra historia. Toca cada escena para descubrirla.</p>
+        <p>Detrás de cada sorpresa hay una fotografía de nuestra historia: una mesa compartida, un pastel, una sonrisa o una convivencia. Descubre los recuerdos que hicieron especial este año.</p>
         <div class="progress-card">
           <span class="progress-label"><strong id="openCount">0</strong> de <strong id="giftCount">12</strong> fotografías descubiertas</span>
           <div class="progress-track" role="progressbar" id="giftProgress" aria-label="Fotografías descubiertas" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0"><span id="giftBar"></span></div>
@@ -57,9 +57,9 @@
         <p class="kicker">CON TODO NUESTRO CARIÑO</p>
         <h2 id="final-title">¡Feliz <em>Navidad!</em></h2>
         <div class="year-shift" aria-label="De 2026 a 2027"><span class="year-old">2026</span><span class="year-arrow" aria-hidden="true">→</span><span class="year-new">2027</span></div>
-        <p>Que este nuevo año nos encuentre con salud, esperanza, nuevas oportunidades y el mismo entusiasmo por construir grandes cosas juntos.</p>
+        <p>Que el 2027 nos traiga salud, paz en nuestros hogares, sueños cumplidos, proyectos nuevos y una buena dosis de risas. Que nunca falten un motivo para reunirnos, un pastel para compartir ni amigos con quienes celebrar. ¡Por todos los recuerdos que aún nos quedan por crear!</p>
         <div class="final-line"></div>
-        <p class="signature">Gracias por ser parte de esta historia.</p>
+        <p class="signature">Gracias por ser parte de este equipo. ¡Felices fiestas!</p>
         <p class="completion" id="completion" hidden>✦ ¡Has descubierto todos nuestros recuerdos! ✦</p>
         <button class="celebrate-year" id="celebrateYear" type="button">¡Celebremos el 2027! <span aria-hidden="true">✦</span></button>
         <a class="back-link" href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a>
@@ -93,7 +93,7 @@
         <div class="gift-photo" hidden>
           <div class="photo-frame"><div class="photo-image-wrap">
             <img class="memory-photo" alt="" decoding="async" hidden>
-            <div class="photo-placeholder" hidden><span class="camera-icon" aria-hidden="true"><i></i></span><strong>Tu fotografía aquí</strong><small>Espacio reservado para un recuerdo del equipo</small></div>
+            <div class="photo-placeholder" hidden><span class="camera-icon" aria-hidden="true"><i></i></span><strong>Revelando el recuerdo…</strong><small>Preparando la fotografía.</small></div>
           </div><div class="photo-caption"><span class="caption-text"></span><span aria-hidden="true">✧</span></div></div>
           <div class="photo-actions"><button type="button" class="zoom-button" hidden>Ver fotografía <span aria-hidden="true">↗</span></button><button type="button" class="close-gift">Ocultar recuerdo <span aria-hidden="true">↶</span></button></div>
         </div>

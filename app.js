@@ -102,6 +102,7 @@ function makePhoto(recuerdo,i){
   const scene=scenes[method];
   article.dataset.theme=recuerdo.tema||"red";
   article.dataset.method=method;
+  if(recuerdo.orientacion==="vertical")article.classList.add("photo-portrait");
   if(i%2)article.classList.add("is-reversed");
   article.querySelector(".copy-shell").dataset.motion=i%2?"right":"left";
   article.querySelector(".photo-shell").dataset.motion=effects[(i+1)%effects.length];
@@ -128,15 +129,18 @@ function makePhoto(recuerdo,i){
   trigger.setAttribute("aria-label",scene.label+": "+recuerdo.titulo);
   close.setAttribute("aria-label","Ocultar recuerdo: "+recuerdo.titulo);
   zoom.setAttribute("aria-label","Ampliar fotografía: "+recuerdo.titulo);
-  img.alt="Fotografía: "+(recuerdo.pie||recuerdo.titulo);
+  img.alt=recuerdo.alt||("Fotografía: "+(recuerdo.pie||recuerdo.titulo));
   function initPhoto(){
     if(initialized)return;
     initialized=true;
     placeholder.hidden=false;
-    if(!recuerdo.foto)return;
+    placeholder.querySelector("strong").textContent="Revelando el recuerdo…";
+    placeholder.querySelector("small").textContent="Preparando la fotografía.";
+    if(!recuerdo.foto){placeholder.querySelector("strong").textContent="Fotografía no disponible";placeholder.querySelector("small").textContent="Este recuerdo todavía no tiene una imagen asignada.";return;}
     img.addEventListener("load",()=>{img.hidden=false;placeholder.hidden=true;zoom.hidden=false;},{once:true});
-    img.addEventListener("error",()=>{img.hidden=true;placeholder.hidden=false;zoom.hidden=true;},{once:true});
-    img.src=recuerdo.foto;
+    img.addEventListener("error",()=>{img.hidden=true;placeholder.hidden=false;zoom.hidden=true;initialized=false;placeholder.querySelector("strong").textContent="No se pudo cargar la fotografía";placeholder.querySelector("small").textContent="Oculta el recuerdo y vuelve a abrirlo para intentar nuevamente.";},{once:true});
+    const separator=recuerdo.foto.includes("?")?"&":"?";
+    img.src=recuerdo.foto+separator+"v=3.2.0";
   }
   trigger.addEventListener("click",()=>{
     if(busy||!photo.hidden)return;

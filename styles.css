@@ -415,3 +415,12 @@ footer{padding-right:max(20px,calc((100% - 1120px)/2));padding-bottom:65px;}
  .year-shift{margin-bottom:14px;}
  .hero-art{background-position:68% center;}
 }
+
+/* Fotografías reales: encuadre completo, sin recortar personas.
+   La fotografía vertical conserva sus dimensiones naturales. */
+.photo-portrait .photo-frame{width:min(100%,350px);align-self:center;}
+.photo-portrait .photo-image-wrap{aspect-ratio:3 / 4;}
+.photo-portrait .photo-actions{justify-content:center;}
+.photo-frame .memory-photo{min-width:0;min-height:0;max-width:100%;max-height:100%;}
+.photo-frame .photo-caption{line-height:1.4;}
+@media(max-width:640px){.photo-portrait .photo-frame{width:min(100%,270px);}}

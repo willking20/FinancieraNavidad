@@ -1,4 +1,4 @@
-# Navidad en equipo — Versión 3.1.0 — animaciones corregidas (2026–2027)
+# Navidad en equipo — Versión 3.2.0 · Recuerdos reales (2026–2027)
 
 Landing page de una sola página, sin menú, con tres capítulos, nueve tarjetas de mensajes y doce escenas de fotografías ocultas. Los recuerdos se revelan mediante regalos, sobres, esferas, ventanas nevadas, fotografías instantáneas y globos de nieve. La página incluye transiciones reversibles de entrada y salida al desplazarse, separadores animados, nieve, confeti, progreso y fuegos artificiales decorativos de Año Nuevo.
 
@@ -8,7 +8,7 @@ Landing page de una sola página, sin menú, con tres capítulos, nueve tarjetas
 3. Abre `index.html` en un navegador moderno o usa Live Server en VS Code. No requiere Internet ni dependencias.
 
 ## Colocar fotografías reales
-Sustituye los doce marcadores ubicados en `assets/fotos/` por las fotos del equipo, conservando los nombres desde `foto-01.jpg` hasta `foto-12.jpg`.
+Las doce fotografías reales compartidas por el usuario ya están incluidas en `assets/fotos/`. Fueron ordenadas por temática, conservando el encuadre original, optimizando su tamaño para la web y omitiendo sus metadatos EXIF. Se incluyeron las doce, incluso las tomas similares; los dos videos se omitieron. Si deseas sustituir alguna fotografía, conserva los nombres desde `foto-01.jpg` hasta `foto-12.jpg`.
 Para JPG, PNG o WebP con otras extensiones, ajusta la ruta `foto` de la escena en `contenido.js`. La imagen se carga únicamente al descubrir el recuerdo y puede ampliarse sin recortes. Las fotografías no se envían a servidores.
 
 ## Cambiar mensajes, fotografías y estructura
@@ -43,7 +43,7 @@ El progreso se ajusta al número de fotografías y cada recuerdo se cuenta una s
 - `pruebas-animaciones.html` y `diagnostico.js`: diagnóstico real en tu navegador, incluidos eventos animationstart y animationend.
 - `.nojekyll`: publicación directa de recursos estáticos en GitHub Pages.
 - `assets/navidad-hero.webp`: portada generada para el proyecto original.
-- `assets/fotos/`: doce marcadores sustituibles.
+- `assets/fotos/`: doce fotografías reales del equipo, optimizadas para web.
 
 ## Movimiento y privacidad
 Puedes detener los efectos decorativos desde **Pausar efectos**; las interacciones siguen funcionando. También se respeta la preferencia de movimiento reducido del sistema. Las partículas se reducen en móviles y la nieve se pausa al cambiar de pestaña. Los efectos de entrada y salida se disparan con el desplazamiento, mediante clases CSS y keyframes, y se repiten al regresar a una escena. Las preferencias de movimiento reducido se respetan por defecto, pero el botón **Activar animaciones** queda disponible para quien desee activar voluntariamente los efectos.
@@ -56,7 +56,7 @@ El proyecto no utiliza cuentas de usuario, envío de imágenes, servicios extern
 
 En la versión anterior, la preferencia de movimiento reducido del dispositivo deshabilitaba todos los efectos y bloqueaba el botón. En esta versión se separó el motor del código de los regalos, se sustituyeron los cálculos de transformación continuos por keyframes CSS reales, se añadió una detección de scroll independiente de IntersectionObserver y se habilitó el botón de activación incluso cuando el dispositivo prefiere movimiento reducido.
 
-Los archivos CSS y JS llevan el parámetro de versión 3.1.0 para evitar reutilizar archivos anteriores en la caché. No se necesita una librería CDN ni conexión a Internet para ejecutar los efectos.
+El motor de animaciones conserva la versión 3.1.0; los archivos de la landing y las fotografías utilizan la versión 3.2.0 para evitar reutilizar los recursos y marcadores anteriores en la caché. No se necesita una librería CDN ni conexión a Internet para ejecutar los efectos.
 
 ### Cómo comprobar que funcionan
 1. Extrae el ZIP **en una carpeta nueva** y abre `pruebas-animaciones.html`.
@@ -80,3 +80,6 @@ Documentación oficial: https://docs.github.com/en/pages/getting-started-with-gi
 
 Si ya sustituiste las imágenes en tu computadora, conserva tu propia carpeta `assets/fotos/` y tu archivo `contenido.js` personalizado al actualizar el código. Verifica que las rutas y extensiones coincidan. Las páginas estáticas publicadas en GitHub Pages pueden ser accesibles públicamente: solicita autorización para compartir las fotografías y evita incluir contenido privado.
 
+
+## Edición 3.2.0: recuerdos reales
+Se mantuvo el motor de animaciones (3.1.0). La edición incluye mensajes navideños, de amistad y de bienvenida al 2027 asociados a las doce fotografías del equipo y nueve tarjetas de texto, dentro de tres capítulos. La foto vertical utiliza un marco adaptado. La página de diagnóstico sigue disponible.
